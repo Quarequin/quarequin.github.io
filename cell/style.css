@@ -1,12 +1,10 @@
 
-html,body {
-	font-family: sans-serif;
-}
+html,body { font-family: sans-serif; margin: 0; }
 
-code,pre,tt,kbd,samp {
-	font-family: Monaco, monospace;
-}
+body { margin: 0; padding: 6pt; }
 
-hr {
-	border-color: teal;
-}
+code,pre,tt,kbd,samp { font-family: Monaco, monospace; }
+
+hr { border-color: teal; margin: -3pt 0; } hr:first-child { margin-top: 0; }
+
+@supports (margin: 0 auto) { body { margin: 0 auto; max-width: 300pt; } }
