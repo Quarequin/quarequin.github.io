@@ -39,7 +39,7 @@ a:active, a:hover, a:focus {
 	image-rendering: crisp-edges;
 	image-rendering: pixelated;
 }*/
-dl.spaced { margin-bottom: 0px; }
+dl.spaced { margin-top: 0px; }
 dl.spaced dt { margin-top: 15px; }
 #nav { margin-left: 0px; }
 #nav li,
