@@ -23,7 +23,7 @@ code,pre,tt,kbd,samp {
 s,del { text-decoration: line-through; }
 hr { border-color: teal; }
 a:link, a:visited {
-	color: cyan;
+	color: aqua;
 	text-decoration: underline;
 }
 a:active, a:hover, a:focus {
