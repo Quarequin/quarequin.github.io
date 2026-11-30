@@ -40,7 +40,7 @@ a:active, a:hover, a:focus {
 	image-rendering: pixelated;
 }*/
 dl.spaced { margin-bottom: 0px; }
-dl.spaced dd { margin-bottom: 15px; }
+dl.spaced dt { margin-top: 15px; }
 #nav { margin-left: 0px; }
 #nav li,
 #nav li ul li { margin-bottom: 5px; }
