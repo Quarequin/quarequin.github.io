@@ -1,0 +1,9 @@
+# msg from QuareQuIn
+
+---
+
+[04/12/2026] QuareQuIn is not sensitive yet, Long Live QuareQuIn! '-'7
+```
+> base 64 > SeKAmWxsIGFkbWl0IGl04oCUSSBicm9rZSBGYWNlYm9va+KAmXMgcGxhdGZvcm0gcnVsZXMuIEl0IHdhcyBteSBvd24gbWlzdGFrZTsgSSBpbmFkdmVydGVudGx5IHNoYXJlZCBjb250ZW50IGZlYXR1cmluZyBudWRpdHksIGV2ZW4gdGhvdWdoIGl0IHdhcyBpbiB0aGUgZm9ybSBvZiBhIGdyYXBoaWMgaWxsdXN0cmF0aW9uLiBGYWNlYm9vayBkaWQgaW5kZWVkIG5vdGlmeSBtZS4gSSBmZWVsIGluY3JlZGlibHkgZW1iYXJyYXNzZWTigJRiZWluZyBhdXRpc3RpYywgSSBjYW4gb25seSBkZXNjcmliZSBteSBzaXR1YXRpb24gYXMgYmVpbmcgbGlrZSBhICJmYWtlIHdoaXRlIGVsZXBoYW50IuKAlGEgcmVndWxhciBlbGVwaGFudCBwYWludGVkIHdoaXRlLCBvbmx5IHRvIGJlIGZvdW5kIG91dC4=
+```
+---
