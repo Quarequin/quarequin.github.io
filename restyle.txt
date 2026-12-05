@@ -1,0 +1,43 @@
+
+600px:
+- body.has-nav:
+  - pad-left: 125pt
+- body.has-nav #nav:
+  - width: 114pt
+  - mar-left: -126pt
+615px:
+- body.has-nav:
+  - pad-left: 130pt
+- body.has-nav #nav:
+  - width: 119pt
+  - mar-left: -131pt
+630px:
+- body.has-nav:
+  - pad-left: 135pt
+- body.has-nav #nav:
+  - width: 124pt
+  - mar-left: -136pt
+645px:
+- body.has-nav:
+  - pad-left: 140pt
+- body.has-nav #nav:
+  - width: 129pt
+  - mar-left: -141pt
+660px:
+- body.has-nav:
+  - pad-left: 145pt
+- body.has-nav #nav:
+  - width: 134pt
+  - mar-left: -146pt
+675px:
+- body.has-nav:
+  - pad-left: 150pt
+- body.has-nav #nav:
+  - width: 139pt
+  - mar-left: -151pt
+690px:
+- body.has-nav:
+  - pad-left: 155pt
+- body.has-nav #nav:
+  - width: 144pt
+  - mar-left: -156pt

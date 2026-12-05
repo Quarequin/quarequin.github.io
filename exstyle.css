@@ -19,7 +19,7 @@
 	@supports (margin: 0 auto) {
 		body.has-nav { max-width: 600pt; }
 	}
-	body.has-nav { padding-left: 125pt; }
+	body.has-nav { padding-left: 155pt; }
 	body.has-nav *.desk-hidden {
 		display: none;
 		position: absolute;
@@ -31,39 +31,39 @@
 		top: 0;
 		padding: 6pt;
 		margin: 0;
-		margin-left: -126pt;
-		width: 114pt;
+		margin-left: -156pt;
+		width: 144pt;
 		height: 100%;
 	}
 	*.no-indent-wide { margin-left: 0; }
 }
 
-@media only screen and (min-width: 615px) {
+@media only screen and (min-width: 600px) and (max-width: 615px) {
+	body.has-nav { padding-left: 125pt; }
+	body.has-nav #nav { width: 114pt; margin-left: -126pt; }
+}
+
+@media only screen and (min-width: 615px) and (max-width: 630px) {
 	body.has-nav { padding-left: 130pt; }
 	body.has-nav #nav { width: 119pt; margin-left: -131pt; }
 }
 
-@media only screen and (min-width: 630px) {
+@media only screen and (min-width: 630px) and (max-width: 645px) {
 	body.has-nav { padding-left: 135pt; }
 	body.has-nav #nav { width: 124pt; margin-left: -136pt; }
 }
 
-@media only screen and (min-width: 645px) {
+@media only screen and (min-width: 645px) and (max-width: 660px) {
 	body.has-nav { padding-left: 140pt; }
 	body.has-nav #nav { width: 129pt; margin-left: -141pt; }
 }
 
-@media only screen and (min-width: 660px) {
+@media only screen and (min-width: 660px) and (max-width: 675px) {
 	body.has-nav { padding-left: 145pt; }
 	body.has-nav #nav { width: 134pt; margin-left: -146pt; }
 }
 
-@media only screen and (min-width: 675px) {
+@media only screen and (min-width: 675px) and (max-width: 690px) {
 	body.has-nav { padding-left: 150pt; }
 	body.has-nav #nav { width: 139pt; margin-left: -151pt; }
-}
-
-@media only screen and (min-width: 690px) {
-	body.has-nav { padding-left: 155pt; }
-	body.has-nav #nav { width: 144pt; margin-left: -156pt; }
 }

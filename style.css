@@ -22,6 +22,7 @@ code,pre,tt,kbd,samp {
 }
 s,del { text-decoration: line-through; }
 hr { border-color: teal; }
+a { text-decoration: none; }
 a:link, a:visited {
 	color: aqua;
 	text-decoration: underline;
