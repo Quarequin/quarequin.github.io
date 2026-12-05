@@ -32,6 +32,20 @@
 <code class="ascii ascii-md"><font color="aqua">&#077;&#077;<a><font color="lime">&#160;&#077;&#077;</font></a></font></code><br>
 </font>
 		</center>
-		<script src="../../.code/jzz.js"></script>
+		<script type="text/javascript">
+require('../../.code/jzz.js');
+require('../../.code/jzz-mid.js');
+
+var data = require('fs').readFileSync('Nocturnal.mid', 'binary');
+var smf = new JZZ.MIDI.SMF(data);
+
+var player = smf.player();
+player.onEnd = function() { console.log('Done!'); };
+
+JZZ().or('Cannot start MIDI engine!').openMidiOut().or('Cannot open MIDI Out!').and(function() {
+  player.connect(this);
+  player.play();
+});
+		</script>
 	</body>
 </html>
