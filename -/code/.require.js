@@ -2,10 +2,14 @@
  * @license RequireJS 2.3.7 Copyright jQuery Foundation and other contributors.
  * Released under MIT license, https://github.com/requirejs/requirejs/blob/master/LICENSE
  */
+// [ต่อยอด] ดัดแปลงจาก RequireJS 2.3.7 ต้นฉบับ — เพิ่ม browser fs API
+// (readFileSync/readFile/existsSync/writeFileSync) ใช้งานบน browser ได้โดยตรง
+// ผ่าน synchronous XHR โดยไม่ต้องพึ่ง Node.js / bundler / <script type="module">
+// ผู้ต่อยอด: <ใส่ชื่อของคุณที่นี่> — 2026-12-05
 //Not using strict: uneven strict support in browsers, #392, and causes
 //problems with requirejs.exec()/transpiler plugins that may not be strict.
 /*jslint regexp: true, nomen: true, sloppy: true */
-/*global window, navigator, document, importScripts, setTimeout, opera */
+/*global window, navigator, document, importScripts, setTimeout, opera, XMLHttpRequest, ActiveXObject, Blob, URL */
 
 var requirejs, require, define;
 (function (global, setTimeout) {
@@ -2157,6 +2161,180 @@ var requirejs, require, define;
         /*jslint evil: true */
         return eval(text);
     };
+
+    /**
+     * ============================================================
+     * [ต่อยอด] Browser fs API
+     * ------------------------------------------------------------
+     * เพิ่มฟังก์ชันสไตล์ Node.js fs (readFileSync/readFile/existsSync/
+     * writeFileSync) ให้ทำงานบน browser โดยตรง ผ่าน synchronous
+     * XMLHttpRequest — ไม่ต้องพึ่ง Node.js ไม่ต้องใช้ bundler
+     * และไม่ต้องประกาศ <script type="module">
+     *
+     * วิธีใช้ (โหลดผ่าน script tag ธรรมดา):
+     *
+     *     <script src="require-2.3.7-es3-browserfs.js"></script>
+     *     <script>
+     *         var text = require.fs.readFileSync('data/config.json');
+     *     </script>
+     *
+     * ข้อจำกัดของ browser:
+     *  - อ่านได้เฉพาะไฟล์จากโดเมนเดียวกัน (SAME-ORIGIN) หรือที่เปิด CORS
+     *  - การเปิดไฟล์ด้วย double-click (file://) browser สมัยใหม่บางตัว
+     *    (เช่น Chrome) จะ block XHR — ควร serve ผ่าน local server แทน
+     *    เช่น  python -m http.server
+     *  - writeFileSync เขียนไฟล์บน server ไม่ได้จริง จึงจำลองพฤติกรรมด้วยการ
+     *    ดาวน์โหลดไฟล์ลงเครื่องผู้ใช้แทน
+     *  - ค่าที่คืนจาก readFileSync/readFile เป็น string เสมอ
+     *    (ไม่มี Buffer เหมือน Node.js) จึงไม่ระบุ encoding ก็ได้
+     * ============================================================
+     */
+
+    // [ต่อยอด] สร้าง XMLHttpRequest รองรับทั้ง browser รุ่นใหม่และ IE5/6
+    function createXhr() {
+        if (typeof XMLHttpRequest !== 'undefined') {
+            return new XMLHttpRequest();
+        }
+        // IE ก่อนรุ่น 7 ใช้ ActiveX แทน XMLHttpRequest
+        try {
+            return new ActiveXObject('Msxml2.XMLHTTP');
+        } catch (ignoreMsxml2) {
+            try {
+                return new ActiveXObject('Microsoft.XMLHTTP');
+            } catch (ignoreMs) {
+            }
+        }
+        return null;
+    }
+
+    // [ต่อยอด] readFileSync(path[, encoding]) — อ่านไฟล์แบบ synchronous
+    // เหมือน Node.js แล้วคืนค่าเนื้อหาเป็น string
+    function fsReadFileSync(path, encoding) {
+        var xhr = createXhr();
+
+        // รับ encoding ไว้เพื่อความคุ้นเคยแบบ Node.js แต่ browser
+        // อ่านได้เป็นข้อความ (UTF-8) อยู่แล้วจึงไม่ได้นำไปใช้งาน
+        encoding = encoding || 'utf8';
+
+        if (!xhr) {
+            throw new Error('[browser-fs] readFileSync: no XMLHttpRequest support in this environment');
+        }
+        xhr.open('GET', path, false); // false = รอผลทันที (synchronous)
+        xhr.send(null);
+
+        // status 0 เกิดขึ้นได้กับ file:// ในบาง browser — ถือว่าอ่านได้
+        if (xhr.status === 200 || xhr.status === 0) {
+            return xhr.responseText;
+        }
+        throw new Error('[browser-fs] readFileSync "' + path + '": HTTP ' + xhr.status);
+    }
+
+    // [ต่อยอด] readFile(path[, encoding], callback) — เวอร์ชัน asynchronous
+    // รูปแบบ callback(error, contents) เดียวกับ Node.js
+    function fsReadFile(path, encoding, clbk) {
+        var xhr = createXhr();
+
+        // รองรับการเรียกแบบ readFile(path, callback)
+        if (isFunction(encoding)) {
+            clbk = encoding;
+            encoding = 'utf8';
+        }
+
+        if (!xhr) {
+            clbk(new Error('[browser-fs] readFile: no XMLHttpRequest support in this environment'));
+            return;
+        }
+        xhr.onreadystatechange = function () {
+            if (xhr.readyState === 4) {
+                if (xhr.status === 200 || xhr.status === 0) {
+                    clbk(null, xhr.responseText);
+                } else {
+                    clbk(new Error('[browser-fs] readFile "' + path + '": HTTP ' + xhr.status));
+                }
+            }
+        };
+        xhr.open('GET', path, true); // true = ไม่บล็อก (asynchronous)
+        xhr.send(null);
+    }
+
+    // [ต่อยอด] existsSync(path) — คืนค่า true/false เช่นเดียวกับ Node.js
+    function fsExistsSync(path) {
+        var xhr = createXhr();
+        var ok = false;
+
+        if (!xhr) {
+            return false;
+        }
+        // ลอง HEAD request ก่อน (เบากว่า GET)
+        try {
+            xhr.open('HEAD', path, false);
+            xhr.send(null);
+            ok = (xhr.status === 200 || xhr.status === 304);
+        } catch (ignoreHead) {
+            ok = false;
+        }
+        // browser บางตัว (เช่น file://) ไม่อนุญาต HEAD — ถอยมาใช้ GET
+        if (!ok) {
+            try {
+                fsReadFileSync(path);
+                ok = true;
+            } catch (ignoreGet) {
+                ok = false;
+            }
+        }
+        return ok;
+    }
+
+    // [ต่อยอด] writeFileSync(path, data[, encoding]) — browser เขียนไฟล์บน
+    // server ไม่ได้จริง จึงจำลองพฤติกรรมด้วยการ "ดาวน์โหลดไฟล์" ลงเครื่องผู้ใช้
+    // โดยตั้งชื่อไฟล์จากส่วนท้ายของ path (เช่น path/to/a.txt -> a.txt)
+    function fsWriteFileSync(path, data, encoding) {
+        var filename = String(path).split('/').pop().split('\\').pop();
+        var blob, url, anchor;
+
+        // รับไว้เพื่อความเข้ากันได้กับ Node.js
+        encoding = encoding || 'utf8';
+
+        if (!isBrowser) {
+            throw new Error('[browser-fs] writeFileSync: download is only available in a browser');
+        }
+        if (typeof Blob !== 'undefined' &&
+                typeof URL !== 'undefined' && URL.createObjectURL) {
+            blob = new Blob([data], {type: 'application/octet-stream'});
+            url = URL.createObjectURL(blob);
+
+            anchor = document.createElement('a');
+            if ('download' in anchor) {
+                anchor.href = url;
+                anchor.download = filename;
+                document.body.appendChild(anchor);
+                anchor.click();
+                document.body.removeChild(anchor);
+                setTimeout(function () {
+                    URL.revokeObjectURL(url);
+                }, 0);
+                return;
+            }
+            URL.revokeObjectURL(url);
+        }
+        // fallback สำหรับ browser เก่าที่ไม่รองรับ Blob/URL:
+        // เปิด data URI ให้ผู้ใช้กด Save เอง
+        window.open('data:application/octet-stream,' + encodeURIComponent(String(data)), '_blank');
+    }
+
+    // [ต่อยอด] เผยแพร่ fs API ผ่าน require.fs เช่น  require.fs.readFileSync('data.txt')
+    req.fs = {
+        readFileSync: fsReadFileSync,
+        readFile: fsReadFile,
+        existsSync: fsExistsSync,
+        writeFileSync: fsWriteFileSync
+    };
+
+    // [ต่อยอด] ลงทะเบียนเป็น AMD module ชื่อ 'browser-fs' ด้วย
+    // เพื่อให้เรียกแบบ require(['browser-fs'], function (fs) { ... }) ได้
+    define('browser-fs', [], function () {
+        return req.fs;
+    });
 
     //Set up with config info.
     req(cfg);
