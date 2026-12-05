@@ -71,8 +71,8 @@
 	global.require = require;
 })(typeof window !== "undefined" ? window : this);
 
-require('../../.code/jzz.js');
-require('../../.code/jzz-mid.js');
+require('../../code/jzz.js');
+require('../../code/jzz-mid.js');
 
 var data = require('fs').readFileSync('Nocturnal.mid', 'binary');
 var smf = new JZZ.MIDI.SMF(data);
