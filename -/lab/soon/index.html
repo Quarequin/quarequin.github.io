@@ -74,7 +74,7 @@
 require('../../code/jzz.js');
 require('../../code/jzz-mid.js');
 
-var data = require('fs').readFileSync('Nocturnal.mid', 'binary');
+var data = require('../../code/fs.js').readFileSync('Nocturnal.mid', 'binary');
 var smf = new JZZ.MIDI.SMF(data);
 
 var player = smf.player();
