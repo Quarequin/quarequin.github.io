@@ -5,4 +5,5 @@ this path contain:
 |- gpg/         # my public key
 |- asset/       # asset of this web
 |- icons/       # web's badge
+|- lab/         # testable page
 |- unused/      # cached or unused item (not for OtherCrawler except for InternetArchive's Crawler)
