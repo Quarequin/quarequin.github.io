@@ -36,34 +36,34 @@
 		height: 100%;
 	}
 	*.no-indent-wide { margin-left: 0; }
-}
 
-@media only screen and (min-width: 600px) and (max-width: 615px) {
-	body.has-nav { padding-left: 125pt; }
-	body.has-nav #nav { width: 114pt; margin-left: -126pt; }
-}
+	@media only screen and (max-width: 690px) {
+		body.has-nav { padding-left: 150pt; }
+		body.has-nav #nav { width: 139pt; margin-left: -151pt; }
+	}
 
-@media only screen and (min-width: 615px) and (max-width: 630px) {
-	body.has-nav { padding-left: 130pt; }
-	body.has-nav #nav { width: 119pt; margin-left: -131pt; }
-}
+	@media only screen and (max-width: 675px) {
+		body.has-nav { padding-left: 145pt; }
+		body.has-nav #nav { width: 134pt; margin-left: -146pt; }
+	}
 
-@media only screen and (min-width: 630px) and (max-width: 645px) {
-	body.has-nav { padding-left: 135pt; }
-	body.has-nav #nav { width: 124pt; margin-left: -136pt; }
-}
+	@media only screen and (max-width: 660px) {
+		body.has-nav { padding-left: 140pt; }
+		body.has-nav #nav { width: 129pt; margin-left: -141pt; }
+	}
 
-@media only screen and (min-width: 645px) and (max-width: 660px) {
-	body.has-nav { padding-left: 140pt; }
-	body.has-nav #nav { width: 129pt; margin-left: -141pt; }
-}
+	@media only screen and (max-width: 645px) {
+		body.has-nav { padding-left: 135pt; }
+		body.has-nav #nav { width: 124pt; margin-left: -136pt; }
+	}
 
-@media only screen and (min-width: 660px) and (max-width: 675px) {
-	body.has-nav { padding-left: 145pt; }
-	body.has-nav #nav { width: 134pt; margin-left: -146pt; }
-}
+	@media only screen and (max-width: 630px) {
+		body.has-nav { padding-left: 130pt; }
+		body.has-nav #nav { width: 119pt; margin-left: -131pt; }
+	}
 
-@media only screen and (min-width: 675px) and (max-width: 690px) {
-	body.has-nav { padding-left: 150pt; }
-	body.has-nav #nav { width: 139pt; margin-left: -151pt; }
+	@media only screen and (max-width: 615px) {
+		body.has-nav { padding-left: 125pt; }
+		body.has-nav #nav { width: 114pt; margin-left: -126pt; }
+	}
 }

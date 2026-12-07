@@ -22,14 +22,13 @@ code,pre,tt,kbd,samp {
 }
 s,del { text-decoration: line-through; }
 hr { border-color: teal; }
-a { text-decoration: none; }
-a:link, a:visited {
+a, a[href=""] { text-decoration: none; }
+a[href] {
 	color: aqua;
 	text-decoration: underline;
 }
-a:active, a:hover, a:focus {
+a[href]:active {
 	color: lime;
-	text-decoration: underline;
 	text-decoration: underline dotted;
 }
 * object * {
