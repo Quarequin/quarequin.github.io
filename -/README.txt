@@ -2,7 +2,7 @@ Hello welcome to my personal web asset
 
 this path contain:
 -/
-|- pubkey/      # my public key
+|- key/         # my public key
 |- asset/       # asset of this web
 |- icons/       # web's badge
 |- lab/         # testable page
