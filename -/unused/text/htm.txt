@@ -96,3 +96,6 @@
 			></p
 		>
 -->
+<!-- Quarequin Logo font make
+<font class="small-caps" color="lime"><font color="aqua">Q</font>uare<font color="aqua">Q</font>u<font color="aqua">I</font>n</font>
+-->
