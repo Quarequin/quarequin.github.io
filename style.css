@@ -53,10 +53,9 @@ ul.half-indent, li.half-indent { margin-left: -20px; }
 object { padding: 0; border-width: 0; }
 object br:first-child, .offscreen
 { display: none; position: absolute; margin: -32768px 0 0 -32768px; }
-* p#webmark { margin: 0; padding: 0; }
-* p#webmark * { padding: 0 5px 0 0; margin: 0; }
+p#webmark, p#webmark .ascii-art a { margin: 0; padding: 0; }
+p#webmark a { padding: 0 5px 0 0; }
 .mr-40 { margin-right: 40px; }
-.my-0 { margin-top: 0; margin-bottom: 0; }
 
 .mt-0 { margin-top: 0; }
 body.has-hdr .head-logo {
@@ -65,7 +64,7 @@ body.has-hdr .head-logo {
 }
 body .mt-5 { margin: 5px 0 0 0; }
 body.has-hdr .head-text { margin: 5px 0; }
-hr.hr-top { margin-top: 0; margin-bottom: 0; }
+hr.hr-top, .my-0 { margin-top: 0; margin-bottom: 0; }
 hr.hr-end { clear: both; margin-top: 0; }
 .highlight { background-color: teal; }
 .offscreen {
