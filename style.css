@@ -53,8 +53,8 @@ ul.half-indent, li.half-indent { margin-left: -20px; }
 object { padding: 0; border-width: 0; }
 object br:first-child, .offscreen
 { display: none; position: absolute; margin: -32768px 0 0 -32768px; }
-p#webmark, p#webmark .ascii-art a { margin: 0; padding: 0; }
-p#webmark a { padding: 0 5px 0 0; }
+p.has-badge, p.has-badge .ascii-art a { margin: 0; padding: 0; }
+p.has-badge a, p.has-badge img { padding: 0 5px 0 0; }
 .mr-40 { margin-right: 40px; }
 
 .mt-0 { margin-top: 0; }
