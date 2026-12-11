@@ -75,6 +75,7 @@ hr.hr-end { clear: both; margin-top: 0; }
 	white-space: pre;
 	line-height: 1.0;
 	letter-spacing: -1px;
+	padding: 0;
 }
 .ascii-art br:first-child {
 	display: none;
