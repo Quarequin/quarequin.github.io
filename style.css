@@ -1,4 +1,3 @@
-@import "exstyle.css";
 
 body {
 	background-color: navy;
@@ -12,7 +11,6 @@ html,body {
 	font-family: ui-sans-serif, sans-serif;
 	font-size: 14.248px;
 	text-decoration: none;
-	overflow-x: hidden;
 }
 code,pre,tt,kbd,samp {
 	white-space: pre-wrap;
@@ -31,45 +29,35 @@ a[href]:active {
 	color: lime;
 	text-decoration: underline dotted;
 }
-.ascii-art {
-	padding: 0;
-	margin: 0;
-}
 /* * {
 	image-rendering: crisp-edges;
 	image-rendering: pixelated;
 }*/
-dl.spaced { margin-top: 0px; }
+dl.spaced, .mt-0, hr.hr-end { margin-top: 0; }
 dl.spaced dt { margin-top: 15px; }
-#nav { margin-left: 0px; }
-#nav li,
-#nav li ul li { margin-bottom: 5px; }
-#nav li ul { margin-left: 40px; padding-left: 20px; }
-ul.no-indent, li.no-indent { margin-left: -40px; }
-ul.half-indent, li.half-indent { margin-left: -20px; }
 .no-marker { list-style: none; }
 /*object.size-112x68 { width: 112px; height: 68px; }*/
 /*object.size-64x64 { width: 64px; height: 64px; }*/
-object { padding: 0; border-width: 0; }
+object { border-width: 0; }
 object br:first-child, .offscreen
 { display: none; position: absolute; margin: -32768px 0 0 -32768px; }
-p.has-badge, p.has-badge .ascii-art a { margin: 0; padding: 0; }
+p.has-badge, p.has-badge .ascii-art a,
+object, .ascii-art { margin: 0; padding: 0; }
 p.has-badge a, p.has-badge img { padding: 0 5px 0 0; }
 .mr-40 { margin-right: 40px; }
 
-.mt-0 { margin-top: 0; }
 body.has-hdr .head-logo {
 	float: left;
 	margin: 5px 5px 5px 0;
 }
-body .mt-5 { margin: 5px 0 0 0; }
-body.has-hdr .head-text { margin: 5px 0; }
+.mt-5 { margin-top: 5px; }
 hr.hr-top, .my-0 { margin-top: 0; margin-bottom: 0; }
-hr.hr-end { clear: both; margin-top: 0; }
+hr.hr-end { clear: both; }
+body.has-hdr .head-text { margin: 5px 0; }
 .highlight { background-color: teal; }
 .offscreen {
-	font-size: 0px;
-	line-height: 0px;
+	font-size: 0;
+	line-height: 0;
 }
 .ascii-art .ascii {
 	white-space: pre;
