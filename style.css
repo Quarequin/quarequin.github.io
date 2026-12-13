@@ -61,14 +61,8 @@ body.has-hdr .head-text { margin: 5px 0; }
 	font-size: 0;
 	line-height: 0;
 }
-.ascii-art .ascii {
-	white-space: pre;
-	line-height: 1.0;
-	letter-spacing: -1px;
-}
-.ascii-art br:first-child {
-	display: none;
-}
+.ascii-art .ascii { white-space: pre; }
+/*.ascii-art br:first-child { display: none; }*/
 .ascii-art .text-center { text-align: center; }
 .ascii-art .ascii-sm { font-size: 5px; }
 .ascii-art .ascii-md { font-size: 6.48px; }
