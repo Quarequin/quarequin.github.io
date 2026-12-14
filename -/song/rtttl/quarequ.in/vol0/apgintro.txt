@@ -1,0 +1,1 @@
+qrn-aintro:d=16,o=5,b=125:c6,a,d6,a,e6,a,8a,e6,a,d6,a,c6,g,8g,a,g,g,g,a,f,8f,a,f,c6,f,b,g,8g,d6,g,32c6,32g,32b,32g,c6,f,g,a,c6,d6,e6,g6,8a6

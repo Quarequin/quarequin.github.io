@@ -1,0 +1,1 @@
+qrn-xtune:d=8,o=6,b=125:c,d,e,a5,e,d,c,f5,a5,c,b5,g5,d,16c,16b5,c,a5,c,d,e,a5,e,d,c,f5,a5,c,b5,g5,d,16c,16b5,a5,a5,c,d,e,a5,e,g,a5,f5,a5,c,b5,g5,d,16c,16b5,a5,a5,c,d,e,a5,e,g,a5,f5,a5,c,b5,g5,d,16c,16b5,c,a5,d,e,f,d,f,g,a,f,a,c7,b,g,b,16g,16e,d,g5,c,b5,c,f5,a5,b5,c,f5,d,e,d,g5,d,16c,16d,b5,b5

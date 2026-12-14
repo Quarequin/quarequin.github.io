@@ -1,0 +1,1 @@
+qrn-tune:d=8,o=6,b=125:c,d,e,a5,e,d,c,f5,a5,c,b5,g5,d,16c,16b5,c,a5,c,d,e,a5,e,d,c,f5,a5,c,b5,g5,d,16c,16b5,a5,a5,c,d,e,a5,e,g,a5,f5,a5,c,b5,g5,d,16c,16b5,a5,a5,c,d,e,a5,e,g,a5,f5,a5,c,b5,g5,d,16c,16b5,c,a5

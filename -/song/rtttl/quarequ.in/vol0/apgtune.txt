@@ -1,0 +1,1 @@
+qrn-atune:d=16,o=5,b=125:c6,a,d6,a,e6,a,8a,e6,a,d6,a,c6,f,8f,a,f,c6,f,b,g,8g,d6,g,32c6,32g,32b,32g,c6,a,8a,c6,a,d6,a,e6,a,8a,e6,a,d6,a,c6,f,8f,a,f,c6,f,b,g,8g,d6,g,32c6,32g,32b,32g,a,a,8a,c6,a,d6,a,e6,a,8a,e6,a,g6,a,a,f,8f,a,f,c6,f,b,g,8g,d6,g,32c6,32g,32b,32g,a,a,8a,c6,a,d6,a,e6,a,8a,e6,a,g6,a,a,f,8f,a,f,c6,f,b,g,8g,d6,g,32c6,32g,32b,32g,c6,a,8a
