@@ -7,3 +7,5 @@ this path contain:
 |- icons/       # web's badge
 |- lab/         # testable page
 |- unused/      # cached or unused item (not for OtherCrawler except for InternetArchive's Crawler)
+|- dump.hmn/    # human dump log
+|- song/        # additional song :)
