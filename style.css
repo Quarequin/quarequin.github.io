@@ -2,6 +2,7 @@
 body {
 	background-color: navy;
 	color: white;
+	margin: 0;
 	margin: 0 auto;
 	padding: 6pt;
 }
@@ -19,7 +20,7 @@ code,pre,tt,kbd,samp {
 	font-size: 14px;
 }
 s,del { text-decoration: line-through; }
-hr { border-color: teal; }
+hr { border: 1px solid teal; }
 a, a[href=""] { text-decoration: none; }
 a[href] {
 	color: aqua;
@@ -40,7 +41,7 @@ dl.spaced dt { margin-top: 15px; }
 .no-marker { list-style: none; }
 /*object.size-112x68 { width: 112px; height: 68px; }*/
 /*object.size-64x64 { width: 64px; height: 64px; }*/
-object { border-width: 0; }
+object { border: 0; }
 object br:first-child, .offscreen
 { display: none; position: absolute; margin: -32768px 0 0 -32768px; }
 p.has-badge, p.has-badge .ascii-art a,
@@ -57,12 +58,7 @@ hr.hr-top, .my-0 { margin-top: 0; margin-bottom: 0; }
 hr.hr-end { clear: both; }
 body.has-hdr .head-text { margin: 5px 0; }
 .highlight { background-color: teal; }
-.offscreen {
-	font-size: 0;
-	line-height: 0;
-}
 .ascii-art .ascii { white-space: pre; }
-/*.ascii-art br:first-child { display: none; }*/
 .ascii-art .text-center { text-align: center; }
 .ascii-art .ascii-sm { font-size: 5px; }
 .ascii-art .ascii-md { font-size: 6.48px; }
