@@ -9,6 +9,6 @@ img[align="right"] { float: right; text-align: right; }
 
 a, a[href=""] { text-decoration: none; } a[href] { text-decoration: underline; }
 
-hr { border-color: teal; margin: -3pt 0; } hr:first-child { margin-top: 0; }
+hr { border: 1px solid teal; margin: -3pt 0; } hr:first-child { margin-top: 0; }
 
 @supports (margin: 0 auto) { body { margin: 0 auto; max-width: 300pt; } }
