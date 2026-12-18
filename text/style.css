@@ -19,7 +19,7 @@ code,pre,tt,kbd,samp {
 }
 s,del { text-decoration: line-through; }
 hr { border: 1px solid teal; }
-a, a[href=""] { text-decoration: none; }
+a { text-decoration: none; }
 a[href] {
 	color: aqua;
 	text-decoration: underline;
