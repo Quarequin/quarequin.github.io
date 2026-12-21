@@ -2,7 +2,7 @@
 html,body {
 	word-wrap: break-word;
 	font-family: ui-sans-serif, sans-serif;
-	font-size: 14.248px;
+	font-size: 14px;
 	text-decoration: none;
 }
 body {
@@ -17,6 +17,7 @@ code,pre,tt,kbd,samp {
 	font-family: ui-monospace, Monaco, monospace;
 	font-size: 14px;
 }
+h1 code { font-size: 28px; }
 s,del { text-decoration: line-through; }
 hr { border: 1px solid teal; }
 a { text-decoration: none; }
