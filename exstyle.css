@@ -1,0 +1,11 @@
+
+@supports (margin: 0 auto) {
+	body {
+		margin: 0 auto;
+		max-width: 1000px;
+	}
+}
+
+@media only screen and (max-width: 400px) {
+	table:first-child td { display: block; width: 100%; }
+}
