@@ -1,9 +1,11 @@
 
 @supports (margin: 0 auto) {
 	body {
+		padding: 6pt;
 		margin: 0 auto;
 		max-width: 1000px;
 	}
+	hr:first-child { margin-top: 0; }
 }
 
 @media only screen and (max-width: 400px) {
