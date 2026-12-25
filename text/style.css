@@ -19,10 +19,7 @@ h1 code { font-size: 28px; }
 s,del { text-decoration: line-through; }
 hr { border: 1px solid teal; }
 a { text-decoration: none; }
-a:active {
-	color: aqua;
-	text-decoration: underline;
-}
+a[href]:hover { text-decoration: underline; }
 
 /* lists & spacing helpers */
 ul.no-indent { margin-left: -40px; }
