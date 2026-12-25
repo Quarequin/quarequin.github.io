@@ -7,7 +7,7 @@ code,pre,tt,kbd,samp { font-family: Monaco, monospace; }
 
 img[align="right"] { float: right; text-align: right; }
 
-a { text-decoration: none; } a:active { color: aqua; text-decoration: underline; }
+a { text-decoration: none; } a[href]:hover { text-decoration: underline; }
 
 hr { border: 1px solid teal; margin: -3pt 0; } hr:first-child { margin-top: 0; }
 
