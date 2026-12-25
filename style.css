@@ -12,10 +12,7 @@ code,pre,tt,kbd,samp {
 
 s,del { text-decoration: line-through; }
 a { text-decoration: none; }
-a:active {
-	color: aqua;
-	text-decoration: underline;
-}
+a[href]:hover { text-decoration: underline; }
 
 .small-caps { font-variant: small-caps; }
 
