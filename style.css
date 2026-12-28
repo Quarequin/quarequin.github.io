@@ -4,7 +4,7 @@ html,body {
 	text-decoration: none;
 }
 
-hr { border-color: teal; }
+hr { border: 1px solid teal; background-color: teal; color: teal; }
 
 code,pre,tt,kbd,samp {
 	font-family: ui-monospace, Monaco, monospace;
