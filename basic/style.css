@@ -17,7 +17,7 @@ code,pre,tt,kbd,samp {
 }
 h1 code { font-size: 28px; }
 s,del { text-decoration: line-through; }
-hr { border: 1px solid teal; }
+hr { border: 1px solid teal; background-color: teal; color: teal; }
 a { text-decoration: none; }
 a[href]:hover { text-decoration: underline; }
 
