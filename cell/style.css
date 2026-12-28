@@ -7,10 +7,8 @@ code,pre,tt,kbd,samp { font-family: Monaco, monospace; }
 
 img[align="right"] { float: right; text-align: right; }
 
-a[href="#menu"] img[align="right"] { margin-top: -2.5px; }
-
 a { text-decoration: none; } a[href]:hover { text-decoration: underline; }
 
-hr { margin: -3pt 0; border: 0; height: 2px; background-color: teal; color: teal; } hr:first-child { margin-top: 0; }
+hr { border: 0; height: 2px; background-color: teal; color: teal; } hr:first-child { margin-top: 0; }
 
 @supports (margin: 0 auto) { body { margin: 0 auto; max-width: 300pt; } }
