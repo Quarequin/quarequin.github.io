@@ -54,12 +54,3 @@ body.has-hdr .head-logo {
 }
 body.has-hdr .head-text { margin: 5px 0; }
 hr.hr-end { clear: both; }
-
-/* mobile header */
-@media only screen and (max-width: 475px) {
-	body.has-hdr .head-text {
-		clear: both;
-		width: 100%;
-		word-break: break-all;
-	}
-}
