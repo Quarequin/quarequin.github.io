@@ -40,7 +40,6 @@
 		width: 144pt;
 		height: 100%;
 	}
-	.no-indent-wide { margin-left: 0; }
 	body.has-nav .desk-hidden {
 		display: none;
 		position: absolute;
