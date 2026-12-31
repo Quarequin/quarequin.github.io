@@ -22,8 +22,8 @@ a { text-decoration: none; }
 a[href]:hover { text-decoration: underline; }
 
 /* lists & spacing helpers */
-ul.no-indent { margin-left: -40px; }
-ul.half-indent { margin-left: -20px; }
+ul.no-indent { padding-left: 0px; }
+ul.half-indent { padding-left: 20px; }
 dl.spaced, .mt-0, hr.hr-end { margin-top: 0; }
 dl.spaced dt { margin-top: 15px; }
 .no-marker { list-style: none; }
